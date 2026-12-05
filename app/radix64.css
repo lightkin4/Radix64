@@ -14,6 +14,20 @@
   @apply data-[orientation=vertical]:h-5 bg-green-700;
 }
 
+.header-actions {
+  @apply ml-auto flex items-center gap-2;
+}
+.header-button {
+  @apply h-8 gap-1.5 px-2 text-xs text-green-200 hover:bg-green-900 hover:text-green-50;
+}
+
+.model-badge {
+  @apply rounded-full border border-green-700 px-2.5 py-1 text-xs text-green-200;
+}
+.model-badge[data-ready="false"] {
+  @apply border-amber-600 text-amber-200;
+}
+
 .app-selector {
   @apply w-72;
 }
@@ -111,4 +125,111 @@
 }
 .question-actions {
   @apply flex gap-2;
+}
+
+.repo-note {
+  @apply rounded border border-green-200 bg-green-50 px-3 py-2 text-xs text-green-800;
+}
+
+/* ── Modals (model settings, GitHub import) ─────────────────────── */
+.modal-backdrop {
+  @apply fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4;
+}
+.modal {
+  @apply flex w-full max-w-lg flex-col gap-4 rounded-lg border bg-white p-5 text-sm shadow-xl;
+}
+.modal-title {
+  @apply text-base font-semibold text-green-900;
+}
+.modal-subtitle {
+  @apply mt-1 text-xs text-green-700;
+}
+.modal-row {
+  @apply flex flex-1 flex-col gap-1.5;
+}
+.modal-label {
+  @apply text-xs font-medium text-green-900;
+}
+.modal-hint {
+  @apply text-xs text-green-700;
+}
+.modal-inline {
+  @apply flex gap-2;
+}
+.modal-error {
+  @apply rounded border border-red-300 bg-red-50 px-3 py-2 text-xs text-red-700;
+}
+.modal-ok {
+  @apply rounded border border-green-300 bg-green-50 px-3 py-2 text-xs text-green-800;
+}
+.modal-actions {
+  @apply flex justify-end gap-2;
+}
+.model-select {
+  @apply w-full;
+}
+.model-name {
+  @apply font-mono text-xs;
+}
+.model-size {
+  @apply ml-2 text-xs text-green-600;
+}
+
+/* ── Terminal (server-managed Ollama console) ───────────────────── */
+.terminal-backdrop {
+  @apply fixed inset-0 z-50 bg-black/40;
+}
+.terminal {
+  @apply absolute inset-y-0 right-0 flex w-full max-w-2xl flex-col border-l border-green-800 bg-green-950 text-green-100 shadow-2xl;
+}
+.terminal-head {
+  @apply flex items-start gap-2 border-b border-green-800 px-4 py-3;
+}
+.terminal-title {
+  @apply text-sm font-semibold text-green-200;
+}
+.terminal-subtitle {
+  @apply text-xs text-green-400;
+}
+.terminal-actions {
+  @apply ml-auto flex items-center gap-1;
+}
+.terminal-button {
+  @apply h-8 px-2 text-xs text-green-200 hover:bg-green-900 hover:text-green-50;
+}
+.terminal-quick {
+  @apply flex flex-wrap gap-1.5 border-b border-green-900 px-4 py-2;
+}
+.terminal-chip {
+  @apply rounded border border-green-800 px-2 py-0.5 font-mono text-xs text-green-300 hover:bg-green-900 hover:text-green-50 disabled:opacity-40;
+}
+.terminal-scroll {
+  @apply min-h-0 flex-1 overflow-y-auto px-4 py-3 font-mono text-xs leading-relaxed;
+}
+.terminal-line {
+  @apply whitespace-pre-wrap break-words;
+}
+.terminal-line[data-kind="cmd"] {
+  @apply mt-2 text-green-300;
+}
+.terminal-line[data-kind="out"] {
+  @apply text-green-100;
+}
+.terminal-line[data-kind="err"] {
+  @apply text-red-300;
+}
+.terminal-line[data-kind="note"] {
+  @apply text-green-500;
+}
+.terminal-cursor {
+  @apply text-green-400;
+}
+.terminal-input-row {
+  @apply flex items-center gap-2 border-t border-green-800 px-4 py-3;
+}
+.terminal-prompt {
+  @apply font-mono text-xs text-green-400;
+}
+.terminal-input {
+  @apply min-w-0 flex-1 border-0 bg-transparent font-mono text-xs text-green-50 outline-none placeholder:text-green-600 disabled:opacity-50;
 }
